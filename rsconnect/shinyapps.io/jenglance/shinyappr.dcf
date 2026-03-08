@@ -1,0 +1,10 @@
+name: shinyappr
+title:
+username: jenglance
+account: jenglance
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 16843694
+bundleId: 11680945
+url: https://jenglance.shinyapps.io/shinyappr/
+version: 1
